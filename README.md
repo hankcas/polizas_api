@@ -204,3 +204,7 @@ polizasapi/src/main/java/com/seguros/polizasapi
 [GitHub](https://github.com/hankcas)
 
 Desarrollado con apoyo de Claude (Anthropic) como asistente de programación.
+
+## Licencia
+
+[MIT](LICENSE)
